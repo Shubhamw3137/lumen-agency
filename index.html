@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lumen — a minimal one-page portfolio &amp; agency template. Clean, editorial, and built for creative studios.">
+  <meta name="author" content="Your Name">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Lumen — Minimal Agency &amp; Portfolio">
+  <meta property="og:description" content="A clean, editorial one-page template for creative studios and freelancers.">
+  <meta property="og:type" content="website">
+
+  <title>Lumen — Minimal Agency &amp; Portfolio Template</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- ====================== HEADER ====================== -->
+  <header class="header" data-header>
+    <div class="header__bar"></div>
+    <div class="header__inner">
+      <a href="#top" class="brand" aria-label="Lumen — home">
+        Lumen<span class="brand__dot">.</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#work" class="nav__link">Work</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#studio" class="nav__link">Studio</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary header__cta">
+        Start a project
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+
+      <button class="burger" data-burger aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile overlay menu -->
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <ul class="mobile-menu__list">
+      <li><a href="#work" class="mobile-menu__link">Work</a></li>
+      <li><a href="#services" class="mobile-menu__link">Services</a></li>
+      <li><a href="#studio" class="mobile-menu__link">Studio</a></li>
+      <li><a href="#contact" class="mobile-menu__link">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__foot">
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="mailto:hello@lumen.studio">hello@lumen.studio</a>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ====================== HERO ====================== -->
+    <section class="hero container">
+      <div class="hero__top">
+        <p class="eyebrow">Independent design studio — est. 2016</p>
+        <span class="hero__avail"><span class="dot"></span> Available for new work</span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="reveal-line"><span>We craft calm,</span></span>
+        <span class="reveal-line"><span><em>considered</em> brands</span></span>
+        <span class="reveal-line"><span class="indent">&amp; digital spaces.</span></span>
+      </h1>
+
+      <div class="hero__bottom">
+        <p class="lead" data-reveal>
+          Lumen is a small studio shaping identities, websites, and products
+          for people who value clarity over noise.
+        </p>
+        <a href="#contact" class="btn btn--ghost" data-reveal>
+          Let’s talk
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+
+      <div style="margin-top: 4rem;">
+        <a href="#work" class="hero__scroll"><span class="line"></span> Scroll to explore</a>
+      </div>
+    </section>
+
+    <!-- ====================== MARQUEE ====================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item">Brand Identity</span>
+        <span class="marquee__item">Web Design</span>
+        <span class="marquee__item">Art Direction</span>
+        <span class="marquee__item">Motion</span>
+        <span class="marquee__item">Strategy</span>
+        <!-- duplicate for seamless loop -->
+        <span class="marquee__item">Brand Identity</span>
+        <span class="marquee__item">Web Design</span>
+        <span class="marquee__item">Art Direction</span>
+        <span class="marquee__item">Motion</span>
+        <span class="marquee__item">Strategy</span>
+      </div>
+    </div>
+
+    <!-- ====================== STUDIO / ABOUT ====================== -->
+    <section class="about section-pad container" id="studio">
+      <div class="about__grid">
+        <div data-reveal>
+          <p class="eyebrow" style="margin-bottom:1.5rem;">The studio</p>
+          <p class="about__statement">
+            We believe great design feels <em>inevitable</em> — quiet, precise,
+            and impossible to imagine any other way.
+          </p>
+          <p class="about__signature">— The Lumen team</p>
+        </div>
+
+        <div class="about__body" data-reveal>
+          <p>
+            Founded in 2016, Lumen partners with founders and culture-led brands
+            to build identities that last. No trends for the sake of trends —
+            just thoughtful systems made to grow with you.
+          </p>
+          <p>
+            From first sketch to final pixel, we keep the team small and the
+            craft high. Every project is led by the people doing the work.
+          </p>
+
+          <dl class="about__credits">
+            <div class="about__credit"><dt>120+</dt><dd>Projects shipped</dd></div>
+            <div class="about__credit"><dt>9</dt><dd>Years running</dd></div>
+            <div class="about__credit"><dt>14</dt><dd>Awwwards</dd></div>
+            <div class="about__credit"><dt>4</dt><dd>Continents</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== WORK ====================== -->
+    <section class="work section-pad container" id="work">
+      <div class="section-head">
+        <div data-reveal>
+          <p class="eyebrow" style="margin-bottom:1rem;">Selected work</p>
+          <h2 class="section-head__title">A few things<br>we’re proud of.</h2>
+        </div>
+        <p class="text-muted" data-reveal style="max-width:38ch;">
+          A small selection of recent collaborations across brand, web, and product.
+        </p>
+      </div>
+
+      <div class="work__grid">
+        <a href="#" class="work-card work-card--wide" data-reveal>
+          <div class="work-card__media">
+            <span class="work-card__tag">Branding</span>
+            <img src="assets/img/work-01.svg" alt="Aperture — visual identity" class="work-card__img">
+          </div>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Aperture — Identity System</h3>
+            <span class="work-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </div>
+        </a>
+
+        <a href="#" class="work-card" data-reveal>
+          <div class="work-card__media">
+            <span class="work-card__tag">Web</span>
+            <img src="assets/img/work-02.svg" alt="Nocturne website" class="work-card__img">
+          </div>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Nocturne</h3>
+            <span class="work-card__year">2025</span>
+          </div>
+        </a>
+
+        <a href="#" class="work-card" data-reveal>
+          <div class="work-card__media">
+            <span class="work-card__tag">Product</span>
+            <img src="assets/img/work-03.svg" alt="Field app" class="work-card__img">
+          </div>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Field — Mobile App</h3>
+            <span class="work-card__year">2025</span>
+          </div>
+        </a>
+
+        <a href="#" class="work-card" data-reveal>
+          <div class="work-card__media">
+            <span class="work-card__tag">Art Direction</span>
+            <img src="assets/img/work-04.svg" alt="Bloom campaign" class="work-card__img">
+          </div>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Bloom Studios</h3>
+            <span class="work-card__year">2024</span>
+          </div>
+        </a>
+
+        <a href="#" class="work-card" data-reveal>
+          <div class="work-card__media">
+            <span class="work-card__tag">Branding</span>
+            <img src="assets/img/work-05.svg" alt="Verdant identity" class="work-card__img">
+          </div>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Verdant &amp; Co.</h3>
+            <span class="work-card__year">2024</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="work__cta" data-reveal>
+        <a href="#" class="btn btn--ghost">
+          View all projects
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ====================== SERVICES ====================== -->
+    <section class="services section-pad container" id="services">
+      <div class="section-head">
+        <div data-reveal>
+          <p class="eyebrow" style="margin-bottom:1rem;">What we do</p>
+          <h2 class="section-head__title">Capabilities</h2>
+        </div>
+        <p class="text-muted" data-reveal style="max-width:38ch;">
+          End-to-end, or exactly the piece you need. We plug in where it counts.
+        </p>
+      </div>
+
+      <div class="services__list">
+        <article class="service" data-reveal>
+          <span class="service__index">01</span>
+          <div>
+            <h3 class="service__title">Brand Identity</h3>
+            <div class="service__tags">
+              <span class="service__tag">Logo systems</span>
+              <span class="service__tag">Typography</span>
+              <span class="service__tag">Guidelines</span>
+            </div>
+          </div>
+          <p class="service__desc">Distinctive identities built on a clear idea — flexible systems, not just a logo.</p>
+        </article>
+
+        <article class="service" data-reveal>
+          <span class="service__index">02</span>
+          <div>
+            <h3 class="service__title">Web &amp; Digital</h3>
+            <div class="service__tags">
+              <span class="service__tag">Design</span>
+              <span class="service__tag">Webflow</span>
+              <span class="service__tag">Development</span>
+            </div>
+          </div>
+          <p class="service__desc">Fast, accessible sites that feel as good as they look across every device.</p>
+        </article>
+
+        <article class="service" data-reveal>
+          <span class="service__index">03</span>
+          <div>
+            <h3 class="service__title">Art Direction</h3>
+            <div class="service__tags">
+              <span class="service__tag">Campaigns</span>
+              <span class="service__tag">Photography</span>
+              <span class="service__tag">Motion</span>
+            </div>
+          </div>
+          <p class="service__desc">Cohesive visual worlds that carry your brand across every touchpoint.</p>
+        </article>
+
+        <article class="service" data-reveal>
+          <span class="service__index">04</span>
+          <div>
+            <h3 class="service__title">Strategy</h3>
+            <div class="service__tags">
+              <span class="service__tag">Positioning</span>
+              <span class="service__tag">Naming</span>
+              <span class="service__tag">Voice</span>
+            </div>
+          </div>
+          <p class="service__desc">The thinking that makes everything else click into place.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================== STATS ====================== -->
+    <section class="section-pad container">
+      <div class="stats" data-reveal>
+        <div class="stats__grid">
+          <div>
+            <p class="stats__num"><span data-count="120" data-suffix="+">0</span><em>+</em></p>
+            <p class="stats__label">Projects delivered for brands worldwide</p>
+          </div>
+          <div>
+            <p class="stats__num"><span data-count="98">0</span><em>%</em></p>
+            <p class="stats__label">Of clients return for a second project</p>
+          </div>
+          <div>
+            <p class="stats__num"><span data-count="14">0</span></p>
+            <p class="stats__label">Industry awards &amp; honourable mentions</p>
+          </div>
+          <div>
+            <p class="stats__num"><span data-count="9">0</span></p>
+            <p class="stats__label">Years of focused, independent practice</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== TESTIMONIAL ====================== -->
+    <section class="section-pad container--narrow">
+      <figure class="quote" data-reveal>
+        <span class="quote__mark">”</span>
+        <blockquote class="quote__text">
+          Working with Lumen felt less like hiring an agency and more like
+          gaining a creative partner.
+        </blockquote>
+        <figcaption class="quote__author">
+          <strong>Mara Velez</strong>
+          <span>Founder, Nocturne</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ====================== CONTACT ====================== -->
+    <section class="contact section-pad container" id="contact">
+      <div class="contact__inner">
+        <p class="contact__eyebrow" data-reveal>Got something in mind?</p>
+        <h2 class="contact__title" data-reveal>
+          Let’s build something<br><em>worth remembering.</em>
+        </h2>
+        <a href="mailto:hello@lumen.studio" class="contact__mail" data-reveal>hello@lumen.studio</a>
+
+        <div class="contact__socials" data-reveal>
+          <a href="#" class="link-arrow">Instagram</a>
+          <a href="#" class="link-arrow">LinkedIn</a>
+          <a href="#" class="link-arrow">Behance</a>
+          <a href="#" class="link-arrow">Dribbble</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <p class="footer__brand">Lumen — design studio for the <em>quietly ambitious.</em></p>
+
+        <nav aria-label="Footer">
+          <p class="footer__col-title">Menu</p>
+          <a href="#work" class="footer__link">Work</a>
+          <a href="#services" class="footer__link">Services</a>
+          <a href="#studio" class="footer__link">Studio</a>
+          <a href="#contact" class="footer__link">Contact</a>
+        </nav>
+
+        <div>
+          <p class="footer__col-title">Elsewhere</p>
+          <a href="#" class="footer__link">Instagram</a>
+          <a href="#" class="footer__link">LinkedIn</a>
+          <a href="#" class="footer__link">Behance</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Lumen Studio. All rights reserved.</span>
+        <span>Built with care.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

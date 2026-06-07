@@ -1,0 +1,68 @@
+@use 'variables' as *;
+@use 'sass:map';
+
+// ----- Responsive breakpoints (mobile-first) ------------------------
+@mixin up($bp) {
+  @if $bp == sm { @media (min-width: $bp-sm) { @content; } }
+  @else if $bp == md { @media (min-width: $bp-md) { @content; } }
+  @else if $bp == lg { @media (min-width: $bp-lg) { @content; } }
+  @else if $bp == xl { @media (min-width: $bp-xl) { @content; } }
+  @else if $bp == xxl { @media (min-width: $bp-xxl) { @content; } }
+  @else { @media (min-width: $bp) { @content; } }
+}
+
+// Max-width (use sparingly — mobile-first preferred)
+@mixin down($bp) {
+  @if $bp == sm { @media (max-width: ($bp-sm - 1px)) { @content; } }
+  @else if $bp == md { @media (max-width: ($bp-md - 1px)) { @content; } }
+  @else if $bp == lg { @media (max-width: ($bp-lg - 1px)) { @content; } }
+  @else if $bp == xl { @media (max-width: ($bp-xl - 1px)) { @content; } }
+  @else { @media (max-width: $bp) { @content; } }
+}
+
+// ----- Centered container -------------------------------------------
+@mixin container {
+  width: 100%;
+  max-width: $container-max;
+  margin-inline: auto;
+  padding-inline: $container-pad;
+}
+
+// ----- Flex helpers -------------------------------------------------
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+// ----- Eyebrow / section label --------------------------------------
+@mixin eyebrow {
+  font-family: var(--font-body);
+  font-size: $fs-xs;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+// ----- Reduced-motion guard -----------------------------------------
+@mixin motion-safe {
+  @media (prefers-reduced-motion: no-preference) { @content; }
+}
+
+// ----- Visually hidden (a11y) ---------------------------------------
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}

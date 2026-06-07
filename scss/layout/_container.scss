@@ -1,0 +1,51 @@
+@use '../abstracts' as *;
+
+.container { @include container; }
+
+.container--narrow {
+  @include container;
+  max-width: 880px;
+}
+
+section { position: relative; z-index: 2; }
+
+.section-pad { padding-block: $section-pad; }
+
+// ----- Section header block -----------------------------------------
+.section-head {
+  display: grid;
+  gap: space('5');
+  margin-bottom: space('8');
+
+  @include up(lg) {
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    gap: space('7');
+  }
+}
+
+.section-head__title {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: $fs-2xl;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+// ----- Scroll reveal (JS toggles .is-visible) -----------------------
+[data-reveal] {
+  @include motion-safe {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity $dur-slow $ease-out,
+      transform $dur-slow $ease-out;
+    transition-delay: var(--reveal-delay, 0s);
+    will-change: opacity, transform;
+  }
+
+  &.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}

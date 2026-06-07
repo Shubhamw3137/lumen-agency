@@ -1,0 +1,126 @@
+@use '../abstracts' as *;
+
+// ----- Service card --------------------------------------------------
+.service {
+  padding: space('6') 0;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: space('4');
+  transition: background-color $dur-base $ease-out;
+
+  @include up(md) {
+    grid-template-columns: 0.5fr 1.5fr 1fr;
+    gap: space('6');
+    align-items: start;
+    padding-inline: space('4');
+  }
+
+  &:hover {
+    @include up(md) { background: var(--paper-2); }
+  }
+
+  &__index {
+    font-family: var(--font-display);
+    font-size: $fs-lg;
+    color: var(--accent);
+  }
+
+  &__title {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-xl;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  &__desc { color: var(--ink-soft); font-size: $fs-sm; }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: space('2');
+    margin-top: space('3');
+  }
+  &__tag {
+    font-size: $fs-xs;
+    letter-spacing: 0.04em;
+    padding: 0.35em 0.85em;
+    border: 1px solid var(--line);
+    border-radius: $radius-pill;
+    color: var(--ink-soft);
+  }
+}
+
+// ----- Work / project card ------------------------------------------
+.work-card {
+  display: block;
+
+  &__media {
+    position: relative;
+    overflow: hidden;
+    border-radius: $radius-md;
+    aspect-ratio: 4 / 3;
+    background: var(--paper-2);
+  }
+
+  &__img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform $dur-slow $ease-out, filter $dur-slow $ease-out;
+  }
+
+  &:hover &__img { transform: scale(1.05); }
+
+  &__tag {
+    position: absolute;
+    top: space('4'); left: space('4');
+    background: var(--paper);
+    color: var(--ink);
+    font-size: $fs-xs;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.5em 1em;
+    border-radius: $radius-pill;
+  }
+
+  &__meta {
+    @include flex-between;
+    gap: space('4');
+    margin-top: space('5');
+    padding-bottom: space('4');
+    border-bottom: 1px solid var(--line);
+  }
+
+  &__title {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-lg;
+    letter-spacing: -0.02em;
+  }
+
+  &__year { color: var(--ink-soft); font-size: $fs-sm; }
+
+  // larger cards span two columns
+  &--wide { @include up(lg) { grid-column: span 2; } }
+  &--wide &__media { @include up(lg) { aspect-ratio: 16 / 9; } }
+}
+
+// arrow chip that pops on hover
+.work-card__go {
+  display: inline-flex;
+  align-items: center; justify-content: center;
+  width: 2.4rem; height: 2.4rem;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  flex: none;
+  transition: background-color $dur-fast $ease-out,
+              color $dur-fast $ease-out,
+              transform $dur-fast $ease-out;
+  svg { width: 0.9rem; height: 0.9rem; }
+}
+.work-card:hover .work-card__go {
+  background: var(--ink);
+  color: var(--paper);
+  transform: rotate(0deg) scale(1.05);
+}

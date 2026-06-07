@@ -1,0 +1,5 @@
+// Single entry point for the abstracts layer.
+// Partials elsewhere import with:  @use '../abstracts' as *;
+@forward 'variables';
+@forward 'functions';
+@forward 'mixins';

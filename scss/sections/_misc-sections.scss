@@ -1,0 +1,119 @@
+@use '../abstracts' as *;
+
+// ----- Services ------------------------------------------------------
+.services__list { margin-top: space('6'); }
+.services .service:last-child { border-bottom: 1px solid var(--line); }
+
+// ----- Work grid -----------------------------------------------------
+.work__grid {
+  display: grid;
+  gap: space('7') space('6');
+  margin-top: space('6');
+  @include up(md) { grid-template-columns: repeat(2, 1fr); }
+}
+
+.work__cta {
+  margin-top: space('8');
+  display: flex;
+  justify-content: center;
+}
+
+// ----- Stats band ----------------------------------------------------
+.stats {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: $radius-lg;
+  padding: clamp(2.5rem, 6vw, 5rem);
+
+  &__grid {
+    display: grid;
+    gap: space('7');
+    @include up(sm) { grid-template-columns: repeat(2, 1fr); }
+    @include up(lg) { grid-template-columns: repeat(4, 1fr); }
+  }
+
+  &__num {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-3xl;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    em { color: var(--accent); font-style: normal; }
+  }
+  &__label {
+    margin-top: space('3');
+    font-size: $fs-sm;
+    color: color-mix(in srgb, var(--paper) 65%, transparent);
+    max-width: 22ch;
+  }
+}
+
+// ----- Testimonial ---------------------------------------------------
+.quote {
+  text-align: center;
+  max-width: 40ch;
+  margin-inline: auto;
+
+  &__mark {
+    font-family: var(--font-display);
+    font-size: $fs-4xl;
+    color: var(--accent);
+    line-height: 0.5;
+    display: block;
+    margin-bottom: space('4');
+  }
+
+  &__text {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-2xl;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    max-width: 24ch;
+    margin-inline: auto;
+  }
+
+  &__author {
+    margin-top: space('6');
+    font-size: $fs-sm;
+    strong { display: block; font-weight: 600; }
+    span { color: var(--ink-soft); }
+  }
+}
+
+// ----- Contact / CTA -------------------------------------------------
+.contact {
+  &__inner { text-align: center; }
+
+  &__eyebrow { @include eyebrow; }
+
+  &__title {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-3xl;
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    margin-block: space('5') space('6');
+
+    em { font-style: italic; color: var(--accent); }
+  }
+
+  &__mail {
+    display: inline-block;
+    font-family: var(--font-display);
+    font-size: $fs-xl;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: space('2');
+    transition: color $dur-fast $ease-out, border-color $dur-fast $ease-out;
+    &:hover { color: var(--accent); border-color: var(--accent); }
+  }
+
+  &__socials {
+    margin-top: space('8');
+    display: flex;
+    flex-wrap: wrap;
+    gap: space('5');
+    justify-content: center;
+    font-size: $fs-sm;
+  }
+}

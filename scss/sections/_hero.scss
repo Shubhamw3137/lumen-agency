@@ -1,0 +1,104 @@
+@use '../abstracts' as *;
+
+.hero {
+  padding-top: clamp(8rem, 18vh, 12rem);
+  padding-bottom: space('8');
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  &__top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: space('4');
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: space('6');
+  }
+
+  &__avail {
+    display: inline-flex;
+    align-items: center;
+    gap: space('3');
+    font-size: $fs-sm;
+    color: var(--ink-soft);
+
+    .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: #36b37e;
+      box-shadow: 0 0 0 0 rgba(54, 179, 126, 0.6);
+      animation: pulse 2.4s infinite;
+    }
+  }
+
+  &__title {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-4xl;
+    line-height: 0.92;
+    letter-spacing: -0.035em;
+
+    em { font-style: italic; color: var(--accent); }
+    .indent { display: inline-block; margin-left: clamp(2rem, 12vw, 11rem); }
+  }
+
+  &__bottom {
+    margin-top: space('8');
+    display: grid;
+    gap: space('6');
+    @include up(md) {
+      grid-template-columns: 1fr auto;
+      align-items: end;
+    }
+  }
+
+  &__scroll {
+    display: inline-flex;
+    align-items: center;
+    gap: space('3');
+    font-size: $fs-xs;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+
+    .line {
+      display: block;
+      width: 52px; height: 1px;
+      background: var(--ink);
+      position: relative;
+      overflow: hidden;
+      &::after {
+        content: '';
+        position: absolute; inset: 0;
+        background: var(--accent);
+        transform: translateX(-100%);
+        animation: slide 2.4s $ease-in-out infinite;
+      }
+    }
+  }
+}
+
+// staggered word reveal on load
+.reveal-line { overflow: hidden; display: block; }
+.reveal-line > span {
+  display: block;
+  @include motion-safe {
+    transform: translateY(105%);
+    animation: rise $dur-slow $ease-out forwards;
+  }
+}
+.reveal-line:nth-child(1) > span { animation-delay: 0.15s; }
+.reveal-line:nth-child(2) > span { animation-delay: 0.3s; }
+.reveal-line:nth-child(3) > span { animation-delay: 0.45s; }
+
+@keyframes rise { to { transform: translateY(0); } }
+@keyframes pulse {
+  70% { box-shadow: 0 0 0 9px rgba(54, 179, 126, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(54, 179, 126, 0); }
+}
+@keyframes slide {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}

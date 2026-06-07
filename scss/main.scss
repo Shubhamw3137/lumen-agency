@@ -1,0 +1,33 @@
+// ============================================================
+//  LUMEN — Minimal Agency / Portfolio Template
+//  Author: Your Name
+//  Architecture: 7-1 pattern (Sass modules / @use)
+//  -----------------------------------------------------------
+//  1. abstracts  — tokens, functions, mixins (no CSS output)
+//  2. base       — reset, theme variables, typography
+//  3. layout     — container, header, footer
+//  4. components — buttons, cards, marquee
+//  5. sections   — hero, about, services, work, etc.
+// ============================================================
+
+@use 'abstracts';
+
+// Base
+@use 'base/reset';
+@use 'base/base';
+@use 'base/typography';
+
+// Layout
+@use 'layout/container';
+@use 'layout/header';
+@use 'layout/footer';
+
+// Components
+@use 'components/buttons';
+@use 'components/cards';
+@use 'components/marquee';
+
+// Sections
+@use 'sections/hero';
+@use 'sections/about';
+@use 'sections/misc-sections';

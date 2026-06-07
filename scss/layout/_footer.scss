@@ -1,0 +1,51 @@
+@use '../abstracts' as *;
+
+.footer {
+  background: var(--ink);
+  color: var(--paper);
+  padding-block: space('9') space('6');
+
+  &__grid {
+    display: grid;
+    gap: space('7');
+    @include up(md) { grid-template-columns: 2fr 1fr 1fr; }
+  }
+
+  &__brand {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-2xl;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    max-width: 16ch;
+
+    em { color: var(--accent); font-style: italic; }
+  }
+
+  &__col-title {
+    @include eyebrow;
+    color: color-mix(in srgb, var(--paper) 55%, transparent);
+    margin-bottom: space('4');
+  }
+
+  &__link {
+    display: block;
+    padding-block: space('2');
+    color: color-mix(in srgb, var(--paper) 80%, transparent);
+    transition: color $dur-fast $ease-out, transform $dur-fast $ease-out;
+    &:hover { color: var(--paper); transform: translateX(4px); }
+  }
+
+  &__bottom {
+    margin-top: space('9');
+    padding-top: space('5');
+    border-top: 1px solid color-mix(in srgb, var(--paper) 16%, transparent);
+    display: flex;
+    flex-wrap: wrap;
+    gap: space('4');
+    justify-content: space-between;
+    align-items: center;
+    font-size: $fs-sm;
+    color: color-mix(in srgb, var(--paper) 60%, transparent);
+  }
+}

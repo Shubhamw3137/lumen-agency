@@ -1,0 +1,47 @@
+@use '../abstracts' as *;
+
+.marquee {
+  overflow: hidden;
+  border-block: 1px solid var(--line);
+  padding-block: space('5');
+  white-space: nowrap;
+  user-select: none;
+
+  &__track {
+    display: inline-flex;
+    align-items: center;
+    gap: space('7');
+    will-change: transform;
+    animation: marquee 38s linear infinite;
+  }
+
+  &:hover .marquee__track {
+    animation-play-state: paused;
+  }
+
+  &__item {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-xl;
+    letter-spacing: -0.02em;
+    display: inline-flex;
+    align-items: center;
+    gap: space('7');
+
+    &::after {
+      content: '';
+      width: 9px; height: 9px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex: none;
+    }
+  }
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track { animation: none; }
+}

@@ -1,0 +1,44 @@
+@use '../abstracts' as *;
+
+// ----- Display headings ---------------------------------------------
+.display {
+  font-family: var(--font-display);
+  font-weight: 300;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  font-optical-sizing: auto;
+}
+
+.display--xl { font-size: $fs-4xl; }
+.display--lg { font-size: $fs-3xl; }
+.display--md { font-size: $fs-2xl; }
+.display--sm { font-size: $fs-xl; }
+
+// Italic accent often used inside display lines
+.display em,
+.italic {
+  font-style: italic;
+  font-weight: 400;
+}
+
+// ----- Body text helpers --------------------------------------------
+.lead {
+  font-size: $fs-lg;
+  color: var(--ink-soft);
+  line-height: 1.5;
+  max-width: 52ch;
+}
+
+.text-muted { color: var(--ink-soft); }
+.text-accent { color: var(--accent); }
+
+.eyebrow { @include eyebrow; }
+
+// Number / stat figure
+.figure {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: $fs-3xl;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}

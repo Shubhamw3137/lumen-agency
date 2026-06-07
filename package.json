@@ -1,0 +1,16 @@
+{
+  "name": "lumen-agency",
+  "version": "1.0.0",
+  "description": "Lumen — a minimal one-page agency & portfolio template built with SCSS.",
+  "author": "Your Name",
+  "license": "Regular / Extended (Envato)",
+  "scripts": {
+    "build": "sass scss/main.scss css/main.css --style=expanded --source-map",
+    "build:min": "sass scss/main.scss css/main.min.css --style=compressed --no-source-map",
+    "watch": "sass --watch scss/main.scss:css/main.css --style=expanded",
+    "dist": "npm run build && npm run build:min"
+  },
+  "devDependencies": {
+    "sass": "^1.100.0"
+  }
+}

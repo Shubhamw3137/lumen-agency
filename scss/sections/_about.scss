@@ -1,0 +1,52 @@
+@use '../abstracts' as *;
+
+.about {
+  &__grid {
+    display: grid;
+    gap: space('7');
+    @include up(lg) {
+      grid-template-columns: 1fr 1.1fr;
+      gap: space('10');
+      align-items: center;
+    }
+  }
+
+  &__statement {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: $fs-2xl;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+
+    em { font-style: italic; color: var(--accent); }
+  }
+
+  &__body { display: grid; gap: space('5'); }
+  &__body p { color: var(--ink-soft); max-width: 46ch; }
+
+  &__signature {
+    margin-top: space('4');
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: $fs-lg;
+  }
+
+  // small clients/credentials grid
+  &__credits {
+    margin-top: space('6');
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: space('5');
+    @include up(sm) { grid-template-columns: repeat(4, 1fr); }
+  }
+  &__credit {
+    border-top: 1px solid var(--line);
+    padding-top: space('3');
+  }
+  &__credit dt {
+    font-family: var(--font-display);
+    font-size: $fs-xl;
+    line-height: 1;
+  }
+  &__credit dd { font-size: $fs-xs; color: var(--ink-soft); margin-top: space('1'); }
+}
